@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 55acf6011891301458a2c736f3dd2eb3, type: 3}
+  m_Name: FolderColorSettings_Perso_theav
+  m_EditorClassIdentifier: FolderColor.Editor::FolderColor.Editor.FolderColorDatabase
+  Mode: 1
+  UserId: 
+  IconEntries:
+  - Guid: 9304026c63cc28640aa369fe8baac3f3
+    IconPath: GroupedPackageFolder.png
+    IconColor: {r: 0.19624422, g: 0.830266, b: 0.8490566, a: 1}
+    HighlightName: 0
+    HighlightChildren: 0
+  - Guid: 0c7c3f8a7c4f4ff4787640ae8d6ac0b0
+    IconPath: FileFolder.png
+    IconColor: {r: 0.6226415, g: 0.6226415, b: 0.6226415, a: 1}
+    HighlightName: 0
+    HighlightChildren: 0
+  Entries: []
